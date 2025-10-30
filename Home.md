@@ -10,4 +10,5 @@ Emphasis is on the specification, organization, implementation, testing, and doc
 
 ### Intentions
 The intentions of making this program public are for portfolio demonstration only. It is intended to provide samples of past work developed.
+
 _Portfolio use only. Please do not copy code._
